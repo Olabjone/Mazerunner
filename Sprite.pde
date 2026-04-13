@@ -84,6 +84,7 @@ class Sprite {
         return findClosestUnvisitedOption(maze);
         
     }
+    
     Cell findClosestUnvisitedOption(Maze maze) {
         
         LinkedList<Cell> queue = new LinkedList<Cell>();
